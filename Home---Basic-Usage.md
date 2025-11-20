@@ -1,0 +1,21 @@
+# Welcome to the Solseek wiki!
+
+## Recommendations
+- Use Nerd Font for overall best experience. Newer fonts like Adwaita Mono will often work as well. Not required. Solus has font-firacode-nerd in the repo which is a nice font or many more are available [here](https://www.nerdfonts.com/).
+- Set default terminal size to at least 125x30 for best experience. Wider is better for the information pane.
+
+## Usage
+### Launching Solseek
+  - Desktop menu entry Solseek
+  - Terminal `solseek`
+### Navigation
+  - Keyboard
+    - <kbd>↓</kbd><kbd>↑</kbd> for navigation
+    - <kbd>ENTER</kbd> to select menu entry
+    - <kbd>ESC</kbd> or <kbd>CTRL</kbd>+<kbd>C</kbd> to go back
+    - <kbd>SHIFT</kbd>+<kbd>TAB</kbd> to select multiple items (<kbd>ENTER</kbd> to execute action)
+  - Mouse / Touchpad
+    - Scroll up/down
+    - Single left click to view entry
+    - Double left click to execute/select entry
+    - <kbd>CTRL</kbd>+left click to select multiple items# # 

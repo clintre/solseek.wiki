@@ -1,6 +1,56 @@
 Automated checking updates for Solus and flatpak packages
 ### Systemd Service / Timer
-Coming soon in 0.4.0
+💡 **Recommended method**
+We create this as a user-level systemd service and timer. This would allow you to receive update notifications for both Solus and Flatpak without the need for Discover or Gnome Software.
+
+**Create systemd user directory**
+```bash
+mkdir -p ~/.config/systemd/user
+```
+**Create the solseek-uc service**
+```bash
+nano ~/.config/systemd/user/solseek-uc.service
+```
+**Add the following and save**
+```bash
+[Unit]
+Description=Run solseek check updates
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/solseek -cu
+
+[Install]
+WantedBy=default.target
+```
+**Create the solseek-uc timer**
+```bash
+nano ~/.config/systemd/user/solseek-uc.timer
+```
+**Add the following and save**
+```bash
+[Unit]
+Description=Run solseek-uc.service every hour
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+```
+**Reload the deamon to pick up the new service and timer files and enable both**
+```bash
+systemctl --user daemon-reload
+systemctl --user enable --now solseek-uc.timer
+systemctl --user enable solseek-uc.service
+```
+**You can verify the timer has been enabled by running the following...**
+```bash
+systemctl --user list-timers
+```
+
+***
 
 ### Login Script Method
 Create the script...

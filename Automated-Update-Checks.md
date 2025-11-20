@@ -1,6 +1,7 @@
 Automated checking updates for Solus and flatpak packages
 ## Systemd Service / Timer
 💡 **Recommended method**
+
 We create this as a user-level systemd service and timer. This would allow you to receive update notifications for both Solus and Flatpak without the need for Discover or Gnome Software.
 
 **Create systemd user directory**

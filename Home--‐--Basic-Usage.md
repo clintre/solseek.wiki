@@ -1,4 +1,6 @@
-# Welcome to the Solseek wiki!
+**Welcome to the Solseek wiki!**
+
+If you need help, have ideas, or want to contribute, please let me know by opening [an issue](https://github.com/clintre/solseek/issues) or posting in [Discussions](https://github.com/clintre/solseek/discussions).
 
 ## Recommendations
 - Use Nerd Font for overall best experience. Newer fonts like Adwaita Mono will often work as well. Not required. Solus has font-firacode-nerd in the repo which is a nice font or many more are available [here](https://www.nerdfonts.com/).

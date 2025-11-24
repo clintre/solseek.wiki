@@ -1,7 +1,7 @@
 This is very much a work in progress!
 
 ## Data Structure for FZF listing
-W use a key|Text approach to the FZF listing and the format is crucial. The structure for the main menus and package lists differs slightly, as with the package list we need to show the status of the package. The single "|" is the crucuial part.
+W use a key|Text approach to the FZF listing and the format is crucial. The structure for the main menus and package lists differs slightly, as with the package list we need to show the status of the package. The single "|" is the crucial part.
 
 ## For menu items
 Found in the [menus](https://github.com/clintre/solseek/blob/main/package/share/solseek/menus) file the structure is simple. 

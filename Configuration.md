@@ -59,7 +59,7 @@ Add or modify the keys you wish to use.
 **Usage**
 `SS_EOPKG_LCACHE=0`
  
-### Assume Yes for package action
+### Assume Yes
 
 `SS_ASSUMEYES`
 

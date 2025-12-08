@@ -28,3 +28,12 @@ sudo eopkg it solseek
     - Single left click to view entry
     - Double left click to execute/select entry
     - <kbd>CTRL</kbd>+left click to select multiple items# # 
+
+## Troubleshooting
+### Lists not populating correcty
+Start Solseek with the clear cache flag
+`solseek -cc`
+
+### Debug Information
+To help troubleshoot run with the --debug
+`solseek --debug`

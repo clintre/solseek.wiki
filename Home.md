@@ -27,7 +27,19 @@ sudo eopkg it solseek
     - Scroll up/down
     - Single left click to view entry
     - Double left click to execute/select entry
-    - <kbd>CTRL</kbd>+left click to select multiple items# # 
+    - <kbd>CTRL</kbd>+left click to select multiple items
+### EOPKG Wrapper / Advanced Upater
+**Wrapper**
+
+Solseek wraps eopkg from the command line. You can use the normal eopkg commands through the solseek command.
+Example `solseek history` = `eopkg history`
+
+**Advanced Updater**
+
+When calling `solseek up` it will update both eopkg and flatpak.
+
+When calling `solseek up -e `it will update everything that is installed. (eopkg, flatpak, snap, distrobox, and firmware)
+
 
 ## Troubleshooting
 ### Lists not populating correcty

@@ -17,3 +17,7 @@ With eopkg, you can often run the commands to check for issues and clean up the 
 `sudo eopkg check` - check and verify packages
 `sudo eopkg dc` - deletes local cache
 `sudo eopkg ur -f` - update local repo files
+
+### Why am I asked for password to install or update?
+
+While Discover and Gnome Software Center use packagekit to perform updates and install/remove, Solseek being a command line tool uses the native command-line tool eopkg. In testing packagekit had some issues performing updates using pkcon update command. The native eopkg has shown to be more reliable for Solseek needs. I will continue to evaluate if that changes or if there is a way to overcome the issues I found with packagkit and pkcon.

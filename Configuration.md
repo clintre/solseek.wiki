@@ -18,77 +18,49 @@ nano ~/.config/solseek/config
 
 ## Available Settings 
 Add or modify the keys you wish to use.
- 
-### Language
+```bash
+## Lines that start with # are not used
 
-`SS_LANG`
+## Overrides auto language setting
+## SS_LANG="en"
 
-⚠️ experimental
+## Fastfetch Options - If fastfetch is installed
+## 0 = disabled | 1 = Enabled (default) with icons key type | 2 = Enabled with string key type
+## If not using a nerd font or having issues with the key icons displaying, set to 2
+SS_FASTFETCH=1
 
-**Available Options**
-- **en** = English (default)
-- **fr** = French
+## Set Menu Style
+## 1 = Compact Menu (default) | 2 = Expanded Menu
+SS_MAINMENU=1
 
-**Usage**
-`SS_LANG="en"`
- 
-### Fastfetch (if installed)
+## Set Theme
+## Changes color set of Solseek
+## Current options are "base" and "solus" (default)
+## Check the Wiki for new options in the future
+SS_THEME="solus"
 
-`SS_FASTFETCH`
+## Default terminal based editor for config files
+## Must be installed
+## Default "nano"
+SS_EDITOR="nano"
 
-**Note** If you are not using a nerd font or having font rendering issues, setting this to 2 will work around the issue.
-**Available Options**
-- **0** = disabled
-- **1** = icons keys (default)
-- **2** = text keys
+## Auto say yes on package and flatpak actions.
+## Warning this will add the flag -y to updates, installs, and other eopkg and flatpak actions
+## 0 = disabled (default) | 1 = enabled
+SS_ASSUMEYES=0
 
-**Usage**
-`SS_FASTFETCH=1`
- 
-### Use Local eopkg cache
+## Disable Solseek check for updates on launch and in the background if the service is enabled.
+## 0 = update checking enabled (default) | 1 = disabled
+SS_DISABLE_UPCHK=0
 
-`SS_EOPKG_LCACHE`
+## Auto say yes on package and flatpak actions.
+## Note: Only is Update Checks are enabled
+## 0 = disabled | 1 = enabled (default) | 2 = service checks only
+SS_NOTIFCATIONS=1
 
-⚠️ experimental
-
-**Note** If the local index file is missing, this will fallback to the online source.
-**Available Options**
-- **0** = disabled (default)
-- **1** = enabled
-
-**Usage**
-`SS_EOPKG_LCACHE=0`
- 
-### Assume Yes
-
-`SS_ASSUMEYES`
-
-⚠️ **Warning** if enabled this will add the `-y` flag to all package and flatpak actions.
-**Available Options**
-- **0** = disabled (default)
-- **1** = enabled
-
-**Usage**
-`SS_ASSUMEYES=0`
- 
-### Theme
-
-`SS_THEME`
-
-**Available Options**
-- **solus**: Solus color theme (default)
-- **base**: Simple dark theme
-
-**Usage**
-`SS_THEME="solus`
- 
-### Default Editor
-
-`SS_EDITOR`
-
-**Available Options**
-- **nano** (default)
-- Any terminal-based editor installed
-
-**Usage**
-`SS_EDITOR="nano`
+## Use local eopkg-index.xml file for package listing instead of online
+## Warning: This is currently experimental
+## 0 = disabled (default) | 1 = enabled
+## Note: If enabled and the eopkg-index.xml it will fallback to online
+SS_EOPKG_LCACHE=0
+```

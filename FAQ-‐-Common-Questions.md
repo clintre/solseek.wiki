@@ -1,5 +1,15 @@
 # Common Questions
 
+### Can I replace Discover or Gnome Software with Solseek
+
+Can you? Yes. Should you? That will depend on your setup. For most environments you can certainly use Solseek instead of either. You can enable Solseek automated update checks and notifications. 
+
+What it will not check or even update is KDE addons. If you are on KDE and use extensions/addons, those use a different packagemanagement that does not have a cli endpoint that we can check or install updates. Beyond that, Solseek can handle all system packages, flatpak, snap, firmware, and even distrobox updates.
+
+I would recommend first disabling update notifications in Discover/Gnome Software and using Solseek as your only package manager for a period of time before taking the step to remove them.
+
+Worst case you can always reinstall them.
+
 ### What is the difference between the Package/Flatpak lists and Desktop Apps?
 
 The Package and Flatpak lists are a raw pull using eopkg/flatpak commands and have more limited search capabilities. However, in the case of the Package list, you can find command-line (non-desktop) tools, like "fzf" for example. Desktop Apps uses the appstream catalog to provide a much more robust search capability and will accurately match more apps to a search like "music".

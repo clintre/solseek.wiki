@@ -31,6 +31,9 @@ fi
 # other updates or clean ups
 ```
 ## Add Script Path to Config
+
+ℹ️ See [Configuration](https://github.com/clintre/solseek/wiki/Configuration) for help
+
 Open config `~/.config/solseek/config`
 
 Set `SS_CUST_UPDATE` to the path of the script

@@ -1,20 +1,39 @@
 **Note:** Configuration is very limited right now but will grow over the next few versions.
 
 ## Create a local config file
-### Option 1: Copy template
+**Option 1: Soleek**
+
+1. Open Solseek
+2. Go to Tools -> Configuration
+
+This will copy the default config and open it in an editor.
+
+**Option 2: Copy template**
+
 This will create your config file with the default settings and inline documentation.
 ```bash
 mkdir -p ~/.config/solseek
 cp /usr/share/solseek/config ~/.config/solseek/
 nano ~/.config/solseek/config
 ```
-### Option 2: Create a config file
+**Option 3: Create a config file**
+
 You can create the **./config/solseek** folder either in the terminal or via the file manager.
 Then create the **config** file and edit it with your favorite editor.
 ```bash
 mkdir -p ~/.config/solseek
-nano ~/.config/solseek/config
+touch ~/.config/solseek/config
 ```
+## Editing Config
+
+**Option 1: Soleek**
+
+1. Open Solseek
+2. Go to Tools -> Configuration
+
+**Option 2: Favorite Editor**
+
+Open ~/.config/solseek/config in your favorite editor
 
 ## Available Settings 
 Add or modify the keys you wish to use.

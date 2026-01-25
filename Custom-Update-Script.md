@@ -8,7 +8,7 @@ Only bash scripts are supported.
 
 Create a new bash script and place it somewhere that your user account has access. **Example:** ~/Scripts
 
-[Examples Below](https://github.com/clintre/solseek/wiki/Custom-Update-Script/_edit#examples--snippets)
+[Examples Below](#examples--snippets)
 
 ## Add Script Path to Config
 

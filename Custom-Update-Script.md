@@ -8,28 +8,8 @@ Only bash scripts are supported.
 
 Create a new bash script and place it somewhere that your user account has access. **Example:** ~/Scripts
 
-Example Script
-```bash
-#!/bin/bash
-OUTDATED=$(brew outdated)
+[Examples Below](https://github.com/clintre/solseek/wiki/Custom-Update-Script/_edit#examples--snippets)
 
-if [ -z "$OUTDATED" ]; then
-    echo "Everything is up to date! No upgrades needed."
-else
-    echo "The following packages are outdated:"
-    echo "$OUTDATED"
-    echo "------------------------------------"
-    
-    echo "Starting upgrade..."
-    brew upgrade
-    
-    echo "Cleaning up old versions..."
-    brew cleanup
-    
-    echo "Update complete!"
-fi
-# other updates or clean ups
-```
 ## Add Script Path to Config
 
 ℹ️ See [Configuration](https://github.com/clintre/solseek/wiki/Configuration) for help
@@ -41,7 +21,8 @@ Set `SS_CUST_UPDATE` to the path of the script
 **Example:**
 `SS_CUST_UPDATE="/home/ce/scripts/myupdatescript.sh"`
 
-## More Working Examples
+## Examples / Snippets
+
 ### AppImage Updates
 This example uses the flatpak Gear Lever's cli options to check and then perform updates if available.
 ```bash
@@ -74,5 +55,26 @@ if flatpak info "it.mijorus.gearlever" &> /dev/null; then
     done
 
     echo "AppImage update check complete."
+fi
+```
+Brew Update
+```bash
+#!/bin/bash
+BREWOD=$(brew outdated)
+
+if [ -z "$BREWOD" ]; then
+    echo "Everything is up to date! No upgrades needed."
+else
+    echo "The following packages are outdated:"
+    echo "$BREWOD"
+    echo "------------------------------------"
+    
+    echo "Starting upgrade..."
+    brew upgrade
+    
+    echo "Cleaning up old versions..."
+    brew cleanup
+    
+    echo "Update complete!"
 fi
 ```

@@ -40,3 +40,39 @@ Set `SS_CUST_UPDATE` to the path of the script
 
 **Example:**
 `SS_CUST_UPDATE="/home/ce/scripts/myupdatescript.sh"`
+
+## More Working Examples
+### AppImage Updates
+This example uses the flatpak Gear Lever's cli options to check and then perform updates if available.
+```bash
+#!/bin/bash
+
+if flatpak info "it.mijorus.gearlever" &> /dev/null; then
+    echo "AppImage Updates - Gear Lever"
+
+    GEARLEVER_CMD="flatpak run it.mijorus.gearlever"
+
+    $GEARLEVER_CMD --list-updates | while read -r line; do
+        # Check if an update is available
+        if [[ "$line" == *"Update available"* ]]; then
+
+            # Extract the path
+            app_path=$(echo "$line" | sed 's/.*] *//')
+
+            # Extract the App Name
+            app_name=$(echo "$line" | sed 's/ *\[.*//')
+
+            if [ -n "$app_path" ]; then
+                echo "--------------------------------------------------"
+                echo "Updating: $app_name"
+                echo "Path: $app_path"
+
+                # Pipe 'yes' TO AUTO-CONFIRM THE (y/N) PROMPT
+                yes | $GEARLEVER_CMD --update "$app_path"
+            fi
+        fi
+    done
+
+    echo "AppImage update check complete."
+fi
+```

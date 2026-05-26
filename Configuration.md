@@ -84,6 +84,10 @@ SS_ASSUMEYES=0
 ## 0 = update checking enabled (default) | 1 = disabled
 SS_DISABLE_UPCHK=0
 
+## Disable System Tray Notifier Icon
+## 0 = Notifier Icon enabled (default) | 1 = disabled
+SS_DISABLE_SYSTRAY=0
+
 ## Auto say yes on package and flatpak actions.
 ## Note: Only is Update Checks are enabled
 ## 0 = disabled | 1 = enabled (default) | 2 = service checks only

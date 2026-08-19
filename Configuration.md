@@ -37,6 +37,7 @@ Open ~/.config/solseek/config in your favorite editor
 
 ## Available Settings 
 Add or modify the keys you wish to use.
+
 ```bash
 ## Config Override Options
 ## Lines that start with # are not used
@@ -80,28 +81,30 @@ SS_EDITOR="nano"
 ## 0 = disabled (default) | 1 = enabled
 SS_ASSUMEYES=0
 
+## Days between Clean the eopkg cache
+## This will run sudo eopkg dc if it had not been run for the days set below. Runs prior to an an update using solseek
+## 0 = disabled (default) | # > 0 = days
+SS_EOPKG_CLEAN_DAYS=0
+
 ## Disable Solseek check for updates on launch and in the background if the service is enabled.
 ## 0 = update checking enabled (default) | 1 = disabled
 SS_DISABLE_UPCHK=0
-
-## Disable System Tray Notifier Icon
-## 0 = Notifier Icon enabled (default) | 1 = disabled
-SS_DISABLE_SYSTRAY=0
 
 ## Auto say yes on package and flatpak actions.
 ## Note: Only is Update Checks are enabled
 ## 0 = disabled | 1 = enabled (default) | 2 = service checks only
 SS_NOTIFCATIONS=1
 
-## Use local eopkg-index.xml file for package listing instead of online
-## Warning: This is currently experimental
-## 0 = disabled (default) | 1 = enabled
-## Note: If enabled and the eopkg-index.xml it will fallback to online
-SS_EOPKG_LCACHE=0
+## Disable using local eopkg index file for cache
+## Warning: This will slow down the loading
+## 0 = local cache enabled (default) | 1 = disable
+## Note: If eopkg-index.xml is missing it will fallback to online
+SS_EOPKG_DCACHE=0
 
 ## Custom Update Script
 ## Allows user to use a custom bash script for updating other tools, like brew and AppImages
 ## Must be a properly formatted bash script
 ## If set, Custom will be an option in the Solseek Update Menu
 # /path/to/customscript.sh
+
 ```

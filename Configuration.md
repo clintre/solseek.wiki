@@ -1,4 +1,4 @@
-### Solseek Wiki - FAQ
+### Solseek Wiki - Configuration
 [Home](https://codeberg.org/clintre/solseek/wiki) | [FAQ](https://codeberg.org/clintre/solseek/wiki/FAQ-%E2%80%90-Common-Questions) | [Configuration](https://codeberg.org/clintre/solseek/wiki/Configuration) | [Custom Updates](https://codeberg.org/clintre/solseek/wiki/Custom-Update-Script) | [Dev Info](https://codeberg.org/clintre/solseek/wiki/Dev-Information)
 
 **Note:** Configuration is very limited right now but will grow over the next few versions.

@@ -1,6 +1,6 @@
 **Welcome to the Solseek wiki!**
 
-If you need help, have ideas, or want to contribute, please let me know by opening [an issue](https://github.com/clintre/solseek/issues) or posting in [Discussions](https://github.com/clintre/solseek/discussions).
+If you need help, have ideas, or want to contribute, please let me know by opening [an issue](https://codeberg.org/clintre/solseek/issues).
 
 ## Getting Started
 ### Installing
@@ -10,8 +10,8 @@ sudo eopkg it solseek
 ```
 
 ### Recommendations
-- Use Nerd Font for overall best experience. Newer fonts like Adwaita Mono will often work as well. Not required. Solus has font-firacode-nerd in the repo which is a nice font or many more are available [here](https://www.nerdfonts.com/).
-- Set default terminal size to at least 125x30 for best experience. Wider is better for the information pane.
+- Use Nerd Font for the overall best experience. Newer fonts like Adwaita Mono will often work as well. Not required. Solus has font-firacode-nerd in the repo which is a nice font or many more are available [here](https://www.nerdfonts.com/).
+- Set the default terminal size to at least 125x30 for the best experience. Wider is better for the information pane.
 
 ## Usage
 ### Launching Solseek

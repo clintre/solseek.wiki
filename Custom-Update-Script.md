@@ -1,4 +1,7 @@
-## Overview
+### Solseek Wiki - Custom Updates
+[Home](https://codeberg.org/clintre/solseek/wiki) | [FAQ](https://codeberg.org/clintre/solseek/wiki/FAQ-%E2%80%90-Common-Questions) | [Configuration](https://codeberg.org/clintre/solseek/wiki/Configuration) | [Custom Updates](https://codeberg.org/clintre/solseek/wiki/Custom-Update-Script) | [Dev Info](https://codeberg.org/clintre/solseek/wiki/Dev-Information)
+
+# Overview
 
 Creating and setting a custom update script will allow a user to update packages that are not managed by Solseek, such as Homebrew, AppImages, etc. This would also be the place to add any post-update calls that a user may want to run.
 

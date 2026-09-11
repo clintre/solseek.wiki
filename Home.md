@@ -1,4 +1,5 @@
-**Welcome to the Solseek wiki!**
+### Solseek Wiki - Home
+[Home](https://codeberg.org/clintre/solseek/wiki) | [FAQ](https://codeberg.org/clintre/solseek/wiki/FAQ-%E2%80%90-Common-Questions) | [Configuration](https://codeberg.org/clintre/solseek/wiki/Configuration) | [Custom Updates](https://codeberg.org/clintre/solseek/wiki/Custom-Update-Script) | [Dev Info](https://codeberg.org/clintre/solseek/wiki/Dev-Information)
 
 If you need help, have ideas, or want to contribute, please let me know by opening [an issue](https://codeberg.org/clintre/solseek/issues).
 

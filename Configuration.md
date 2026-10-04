@@ -114,36 +114,71 @@ SS_EOPKG_DCACHE=0
 
 ## Themes
 Built-in themes
-Please note currently light themes are a work in progress.
 
+**Notes**
+- Currently light themes are a work in progress.
+- Themes only effect the main interface not the terminal actions
+
+### Dark Themes
 **catppuccin-frappe**
-![catppuccin-frappe](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-frappe.png)
 
-**catppuccin-latte**
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-frappe.png)
 
 **catppuccin-macchiato**
 
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-macchiato.png)
+
 **catppuccin-mocha**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-mocha.png)
 
 **dracula**
 
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/dracula.png)
+
 **github-dark**
 
-**github-light**
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/github-dark.png)
 
 **gruvbox**
 
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/gruvbox.png)
+
 **material-dark**
 
-**material-light**
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/material-dark.png)
 
 **monokai**
 
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/monokai.png)
+
 **nord**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/nord.png)
 
 **solarized-dark**
 
-**solarized-light**
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/solarized-dark.png)
 
 **tokyo-night**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/tokyo-night.png)
+
+### Light Themes (WIP)
+
+**catppuccin-latte (WIP)**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-latte.png)
+
+**github-light**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/github-light.png)
+
+**material-light**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/material-light.png)
+
+**solarized-light**
+
+![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/solarized-light.png)
 

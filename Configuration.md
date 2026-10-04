@@ -70,8 +70,8 @@ SS_MAINMENU=1
 
 ## Set Theme
 ## Changes color set of Solseek
-## Current options are "base" and "solus" (default)
-## Check the Wiki for new options in the future
+## Default: "solus" (terminal with Solus accents)
+## For options see: https://codeberg.org/clintre/solseek/wiki/Configuration#themes
 SS_THEME="solus"
 
 ## Default terminal based editor for config files
@@ -111,3 +111,39 @@ SS_EOPKG_DCACHE=0
 # /path/to/customscript.sh
 
 ```
+
+## Themes
+Built-in themes
+Please note currently light themes are a work in progress.
+
+**catppuccin-frappe**
+![catppuccin-frappe](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-frappe.png)
+
+**catppuccin-latte**
+
+**catppuccin-macchiato**
+
+**catppuccin-mocha**
+
+**dracula**
+
+**github-dark**
+
+**github-light**
+
+**gruvbox**
+
+**material-dark**
+
+**material-light**
+
+**monokai**
+
+**nord**
+
+**solarized-dark**
+
+**solarized-light**
+
+**tokyo-night**
+

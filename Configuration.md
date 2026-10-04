@@ -117,7 +117,8 @@ Built-in themes
 
 **Notes**
 - Currently light themes are a work in progress.
-- Themes only effect the main interface not the terminal actions
+- At this time themes only effect the main interface not the terminal actions. Full theming support is on the way.
+- Best practice is to use a light theme for a light terminal theme and dark for a dark terminal theme. 
 
 ### Dark Themes
 **catppuccin-frappe**
@@ -164,9 +165,9 @@ Built-in themes
 
 ![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/tokyo-night.png)
 
-### Light Themes (WIP)
+### Light Themes
 
-**catppuccin-latte (WIP)**
+**catppuccin-latte**
 
 ![](https://codeberg.org/clintre/solseek/raw/branch/main/demo/catppuccin-latte.png)
 

@@ -118,6 +118,7 @@ Built-in themes
 **Notes**
 - Currently light themes are a work in progress.
 - At this time themes only effect the main interface not the terminal actions. Full theming support is on the way.
+- Theme support may vary based on which terminal emulator being used.
 - Best practice is to use a light theme for a light terminal theme and dark for a dark terminal theme. 
 
 ### Dark Themes

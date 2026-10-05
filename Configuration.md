@@ -127,7 +127,7 @@ Built-in themes
 - Theme support may vary based on which terminal emulator is being used.
 - Best practice is to use a light theme for a light terminal theme and dark for a dark terminal theme. 
 
-Want to submit a theme? Check out our [Creating Themes](https://codeberg.org/clintre/solseek/wiki/Dev-Information#creating-themes)guide.
+Want to submit a theme? Check out our [Creating Themes](https://codeberg.org/clintre/solseek/wiki/Dev-Information#creating-themes) guide.
 
 ### Dark Themes
 **catppuccin-frappe**

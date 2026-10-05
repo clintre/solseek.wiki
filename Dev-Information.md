@@ -25,9 +25,9 @@ Structure / Format for **Installed** Packages: `packageid|\033[32m⬤ packagenam
 **Package Location:** `/package/share/solseek/themes`
 
 **Variables**
-- `SS_COLOR_BASE` The closest 255 number to the main color of the theme. Used for lmited TTY use.
+- `SS_COLOR_BASE` The closest 255 number to the main color of the theme. Used for limited TTY use.
 - `SS_FZF_COLORS` The main UI theme using FZF theme settings. 
-- `SS_THCLR_x` Terminal color overrides to help the non FZF areas closely match the FZF UI. This also helps with text areas that FZF misses in some cases.
+- `SS_THCLR_x` Terminal color overrides (see example) to help the non FZF areas closely match the FZF UI. This also helps with text areas that FZF misses in some cases.
 
 **Example:** `tokyo-night.theme`
 ```bash
